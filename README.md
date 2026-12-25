@@ -62,6 +62,7 @@ Legend: 🆓 free · 💰 freemium (core features free, extras paid) · ⭐ edit
 - [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) - Convert paper sizes between A, B, C, US and envelope series and get exact pixel dimensions at 72 to 600 DPI. 🆓
 - [SharkFoto SVG Converter](https://sharkfoto.com/free-tools/image/svg-converter/) - Rasterize SVG files to PNG or JPG at a chosen resolution, with transparent PNG output and no account required. 🆓
 - [SpideyData CSV to JSON Converter](https://kieapi.com/tools/csv-to-json) - Turn CSV or TSV into a JSON array of objects, keeping leading zeros, long IDs and empty fields as strings. 🆓
+* [NeoUGC Free Video & Subtitle Tools](https://neougc.com/tools) - Browser-local SRT/VTT converter, video duration/FPS calculator, aspect-ratio converter, 9:16 safe-zone previewer, and local C2PA scanner (zero uploads, no login).
 
 ### Crontab
 
